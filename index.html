@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- ==================== PART 1: PAGE SETUP & CSS LINK ==================== -->
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RechargeHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== PART 2: TOP HEADER & LOGO ==================== -->
+  <header>
+    <img src="logo.png" alt="RechargeHub Logo" class="logo-img" />
+    <h1>RechargeHub</h1>
+    <p>Jio | Airtel | Vi | BSNL Prepaid Plans</p>
+  </header>
+
+  <!-- ==================== PART 3: SEARCH, FILTER, SORT & CARDS CONTAINER ==================== -->
+  <div class="main-box">
+    <div class="top-bar">
+      <input type="text" id="searchBox" placeholder="Search plan, SIM or price..." onkeyup="filterAndSort()" />
+
+      <div class="btn-group">
+        <button onclick="setValidity('all')">All</button>
+        <button onclick="setValidity(28)">28 Days</button>
+        <button onclick="setValidity(56)">56 Days</button>
+        <button onclick="setValidity(84)">84 Days</button>
+        <button onclick="setValidity(300)">300+ Days</button>
+      </div>
+
+      <select id="sortBox" onchange="filterAndSort()">
+        <option value="none">Sort By</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+
+    <p class="note">Note: Click card for Benefits | Double-click card for Cost per day</p>
+    <p id="errorMsg"></p>
+
+    <div id="cardsBox" class="cards-container"></div>
+  </div>
+
+  <!-- ==================== PART 4: PAYMENT POPUP MODAL & JS LINK ==================== -->
+  <div id="popup" class="popup-bg">
+    <div class="popup-card">
+      <h3 id="planTitle">Recharge</h3>
+
+      <div id="formStep">
+        <input type="text" id="phoneNum" maxlength="10" placeholder="Enter 10-digit Mobile Number" />
+        <p class="small-title">Choose Payment Method:</p>
+        <label><input type="radio" name="pay" value="UPI" checked /> UPI</label><br />
+        <label><input type="radio" name="pay" value="Debit Card" /> Debit Card</label><br />
+        <label><input type="radio" name="pay" value="Net Banking" /> Net Banking</label>
+        <p id="popError"></p>
+        <button class="red-btn" onclick="startPayment()">Pay Now</button>
+        <button class="gray-btn" onclick="closePopup()">Cancel</button>
+      </div>
+
+      <div id="pendingStep" style="display: none;">
+        <div class="loader"></div>
+        <p>Payment Pending... Please wait</p>
+      </div>
+
+      <div id="doneStep" style="display: none;">
+        <h2 style="color: lightgreen;">✔ Recharge Successful!</h2>
+        <p id="doneText"></p>
+        <button class="red-btn" onclick="closePopup()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

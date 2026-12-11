@@ -1,0 +1,219 @@
+/* ==================== PART 1: DARK THEME & HEADER DESIGN ==================== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+header {
+  background-color: rgb(15, 14, 14);
+  text-align: center;
+  padding: 15px;
+  border-bottom: 2px solid red;
+}
+
+.logo-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
+
+header h1 {
+  margin: 0;
+  color: red;
+}
+
+.main-box {
+  width: 90%;
+  margin: 20px auto;
+}
+
+/* ==================== PART 2: SEARCH BAR, FILTER BUTTONS & SORT DROPDOWN ==================== */
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  background-color: darkslategray;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+input, select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid gray;
+  background-color: black;
+  color: white;
+}
+
+.btn-group button {
+  padding: 8px 12px;
+  background-color: black;
+  color: white;
+  border: 1px solid gray;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-group button:hover {
+  background-color: red;
+}
+
+.note {
+  color: lightgray;
+  font-size: 14px;
+}
+
+#errorMsg {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}
+
+/* ==================== PART 3: FLEXBOX PLAN CARDS, HOVER ANIMATION & RED BUTTON ==================== */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background-color: rgb(0, 0, 0);
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 15px;
+  width: 30%;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  border-color: red;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: tomato;
+}
+
+.sim-tag {
+  background-color: black;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.benefit-box, .cost-box {
+  display: none;
+  background-color: black;
+  padding: 8px;
+  margin-top: 8px;
+  border-radius: 5px;
+  font-size: 13px;
+  color: gold;
+}
+
+.red-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.red-btn:hover {
+  background-color: darkred;
+}
+
+.gray-btn {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  background-color: gray;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ==================== PART 4: PAYMENT POPUP, SPINNER & MEDIA QUERIES ==================== */
+.popup-bg {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-card {
+  background-color: darkslategray;
+  padding: 20px;
+  border-radius: 10px;
+  width: 320px;
+  border: 1px solid red;
+  text-align: center;
+}
+
+#phoneNum {
+  width: 90%;
+  margin: 10px 0;
+}
+
+.small-title {
+  margin: 8px 0;
+  font-size: 14px;
+  color: lightgray;
+}
+
+#popError {
+  color: red;
+  font-size: 13px;
+}
+
+.loader {
+  border: 5px solid gray;
+  border-top: 5px solid red;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  margin: 15px auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: 47%;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 100%;
+  }
+}

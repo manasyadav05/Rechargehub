@@ -1,0 +1,14 @@
+[
+  { "operator": "Jio", "planName": "Jio True 5G", "price": 299, "validity": 28, "data": "1.5 GB/day", "calls": "Unlimited", "benefits": "Unlimited 5G + JioTV + 100 SMS/day" },
+  { "operator": "Jio", "planName": "Jio Max 349", "price": 349, "validity": 28, "data": "2 GB/day", "calls": "Unlimited", "benefits": "Unlimited 5G + JioCinema + JioCloud" },
+  { "operator": "Jio", "planName": "Jio Value 666", "price": 666, "validity": 70, "data": "1.5 GB/day", "calls": "Unlimited", "benefits": "Unlimited 5G + Free Caller Tunes" },
+  { "operator": "Jio", "planName": "Jio Annual 3599", "price": 3599, "validity": 365, "data": "2.5 GB/day", "calls": "Unlimited", "benefits": "Unlimited 5G + Prime Video Mobile" },
+  { "operator": "Airtel", "planName": "Airtel Smart 299", "price": 299, "validity": 28, "data": "1 GB/day", "calls": "Unlimited", "benefits": "Free Hellotunes + Wynk Music" },
+  { "operator": "Airtel", "planName": "Airtel 5G Plus 379", "price": 379, "validity": 30, "data": "2 GB/day", "calls": "Unlimited", "benefits": "Unlimited 5G + Airtel Xstream Play" },
+  { "operator": "Airtel", "planName": "Airtel Super 859", "price": 859, "validity": 84, "data": "1.5 GB/day", "calls": "Unlimited", "benefits": "Unlimited 5G + Apollo 24/7 Circle" },
+  { "operator": "Vi", "planName": "Vi Hero 349", "price": 349, "validity": 28, "data": "1.5 GB/day", "calls": "Unlimited", "benefits": "12AM-6AM Free Data + Weekend Rollover" },
+  { "operator": "Vi", "planName": "Vi Super 579", "price": 579, "validity": 56, "data": "1.5 GB/day", "calls": "Unlimited", "benefits": "Binge All Night + Vi Movies & TV" },
+  { "operator": "Vi", "planName": "Vi Max 859", "price": 859, "validity": 84, "data": "1.5 GB/day", "calls": "Unlimited", "benefits": "Data Delights + Weekend Rollover" },
+  { "operator": "BSNL", "planName": "BSNL Budget 199", "price": 199, "validity": 30, "data": "2 GB/day", "calls": "Unlimited", "benefits": "100 SMS/day + Free PRBT" },
+  { "operator": "BSNL", "planName": "BSNL Long 797", "price": 797, "validity": 300, "data": "2 GB/day", "calls": "Unlimited", "benefits": "First 60 Days Freebies + 100 SMS/day" }
+]
